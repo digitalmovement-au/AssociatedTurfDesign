@@ -2,10 +2,10 @@
 import { varieties, img } from "../data/site";
 import Icon from "./Icon.astro";
 const opts = [
-  { id: "shade", icon: "shade", label: "Shady yards", title: "Best for shade", body: "Buffalo grasses are the best performers in shady areas. Matilda and Sir Walter thrive with as little as 3 to 4 hours of direct sunlight, while Shademaster is up to 85% shade tolerant.", picks: ["matilda", "sir-walter", "shademaster"] },
-  { id: "wear", icon: "footprints", label: "Kids and pets", title: "Best for high wear", body: "Kikuyu is hardy and fast repairing, making it a top choice for active families, pets and high traffic lawns. Sir Walter and Matilda are also durable options.", picks: ["kikuyu", "sir-walter", "matilda"] },
-  { id: "dry", icon: "drop", label: "Drought tolerance", title: "Best for dry conditions", body: "Sir Walter and Matilda Soft Leaf Buffalo have deep root systems and broad leaf blades that retain moisture. Kikuyu is also drought tough.", picks: ["sir-walter", "matilda", "kikuyu"] },
-  { id: "easy", icon: "leaf", label: "Low maintenance", title: "Easiest to look after", body: "Sir Walter and Matilda have low thatch build up, slow vertical growth and minimal fertiliser needs. Shademaster also requires minimal mowing.", picks: ["sir-walter", "matilda", "shademaster"] },
+  { id: "shade", icon: "shade", label: "Shady yards", title: "Best for shade", body: "Buffalo grasses are the best performers in shady areas. Matilda and Sir Walter thrive with as little as 3 to 4 hours of direct sunlight.", picks: ["matilda", "sir-walter"] },
+  { id: "wear", icon: "footprints", label: "Kids and pets", title: "Best for high wear", body: "Kikuyu is hardy and fast repairing, making it a top choice for active families, pets and high traffic lawns. Matilda and Sir Walter are also durable options.", picks: ["kikuyu", "sir-walter", "matilda"] },
+  { id: "dry", icon: "drop", label: "Drought tolerance", title: "Best for dry conditions", body: "Matilda and Sir Walter Soft Leaf Buffalo have deep root systems and broad leaf blades that retain moisture. Kikuyu is also drought tough.", picks: ["matilda", "sir-walter", "kikuyu"] },
+  { id: "easy", icon: "leaf", label: "Low maintenance", title: "Easiest to look after", body: "Matilda and Sir Walter have low thatch build up, slow vertical growth and minimal fertiliser needs.", picks: ["matilda", "sir-walter"] },
   { id: "fine", icon: "feather", label: "Premium finish", title: "Best for a manicured look", body: "For a premium fine leaf finish, Wintergreen and Greenlees Park Couch provide exceptional presentation in sunny locations.", picks: ["wintergreen", "greenlees-park"] },
 ];
 const by = (s: string) => varieties.find((v) => v.slug === s)!;

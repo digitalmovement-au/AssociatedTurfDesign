@@ -235,7 +235,7 @@ export function landing(e: Entry): Landing | null {
   const between = faqIdx >= 0 ? rest.slice(0, faqIdx) : rest.slice(0, -1);
   const simple = (g?: Group) => (g ? { title: g.title, text: (g.body.find((t) => t.t === "p") as any)?.text ?? "" } : undefined);
   const pick = (re: RegExp) => between.find((g) => re.test(g.title));
-  res.varieties = simple(pick(/variet|grass|compare|choose|six|turf before|grown on our/i) ?? between[0]);
+  res.varieties = simple(pick(/variet|grass|compare|choose|five|six|turf before|grown on our/i) ?? between[0]);
   res.steps = simple(pick(/step|easy|placing|working with|booking|planning your|finding|paddock to your|farm to your lawn|ordering/i) ?? between[3]);
   res.midCta = simple(between.find((g) => /\?$/.test(g.title) && g !== res.varieties && g !== res.steps) ?? between[1]);
   const used = new Set([res.varieties?.title, res.steps?.title, res.midCta?.title]);

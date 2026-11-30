@@ -13,11 +13,11 @@ import { business, img, varieties } from "../data/site";
 import { all, firstImage, get, tokenize } from "../lib/content";
 
 const faqs = [
-  { q: "Which turf type is best for shade?", a: "Buffalo grasses like Matilda, Sir Walter and Shademaster are the best performers in shady areas. Matilda and Sir Walter thrive with as little as 3 to 4 hours of direct sunlight. Kikuyu and Couch varieties such as Wintergreen and Greenlees Park need full sun (6+ hours daily)." },
-  { q: "Which turf has the best drought tolerance?", a: "Sir Walter and Matilda Soft Leaf Buffalo are both excellent for drought tolerance due to their deep root systems and broad leaf blades that retain moisture. Kikuyu is also drought tough, though it may brown off more quickly in extreme heat." },
-  { q: "What is the best turf for high wear areas or pets?", a: "Kikuyu is very hardy and fast repairing, making it a top choice for active families, pets and high traffic lawns. Sir Walter and Matilda are also durable but recover more slowly from heavy wear." },
-  { q: "Which turf is the lowest maintenance?", a: "Sir Walter and Matilda Soft Leaf Buffalo are considered low maintenance due to their low thatch build up, slow vertical growth and minimal fertiliser needs. Kikuyu and Couch varieties grow quickly and require more frequent mowing and edging." },
-  { q: "What is the difference between Matilda and Sir Walter?", a: "Both are premium soft leaf Buffalo varieties with similar traits, but Matilda is a semi dwarf variety with finer leaves and a denser growth habit. It can feel softer underfoot and may need slightly less mowing." },
+  { q: "Which turf type is best for shade?", a: "Buffalo grasses like Matilda and Sir Walter are the best performers in shady areas, thriving with as little as 3 to 4 hours of direct sunlight. Kikuyu and Couch varieties such as Wintergreen and Greenlees Park need full sun (6+ hours daily)." },
+  { q: "Which turf has the best drought tolerance?", a: "Matilda and Sir Walter Soft Leaf Buffalo are both excellent for drought tolerance due to their deep root systems and broad leaf blades that retain moisture. Kikuyu is also drought tough, though it may brown off more quickly in extreme heat." },
+  { q: "What is the best turf for high wear areas or pets?", a: "Kikuyu is very hardy and fast repairing, making it a top choice for active families, pets and high traffic lawns. Matilda and Sir Walter are also durable but recover more slowly from heavy wear." },
+  { q: "Which turf is the lowest maintenance?", a: "Matilda and Sir Walter Soft Leaf Buffalo are considered low maintenance due to their low thatch build up, slow vertical growth and minimal fertiliser needs. Kikuyu and Couch varieties grow quickly and require more frequent mowing and edging." },
+  { q: "What is the difference between Matilda and Sir Walter?", a: "Both are premium soft leaf Buffalo varieties with similar traits, but Matilda is a semi dwarf variety with finer leaves and a denser growth habit. It feels softer underfoot, has very good wear tolerance and may need slightly less mowing, which is why Matilda is our top recommendation for most Sydney homes." },
   { q: "Which turf establishes the fastest after laying?", a: "Kikuyu establishes the fastest thanks to its vigorous growth habit. Couch grasses also establish quickly in warm weather. Buffalo varieties establish more slowly but form a dense, weed resistant lawn once mature." },
 ];
 const projects = ["New homes", "Lawn renovations", "Landscapers", "Builders", "Schools", "Councils", "Sporting fields", "Commercial developments", "Parks", "Display homes"];
@@ -38,7 +38,7 @@ const story: Seg[] = [
 const features = [
   { icon: "scissors", title: "Harvested fresh to order", body: "Every roll is cut on demand with modern harvesting machinery, never stockpiled, so your turf arrives green, moist and ready to lay the same day.", image: "2023/01/maxi-5.jpg" },
   { icon: "pin", title: "Grown on the Hawkesbury River", body: "Our farm sits on the Cornwallis Flats at Windsor, where the river has built up rich, fertile soil for dense turf with strong roots.", image: "2018/10/SFPP4050.jpg" },
-  { icon: "grid", title: "Six varieties for every yard", body: "Matilda, Sir Walter and Shademaster buffalo, Kikuyu, Greenlees Park and Wintergreen couch, matched to your sun, shade and lifestyle.", image: "2023/02/gal2023-7.jpg" },
+  { icon: "grid", title: "Five varieties for every yard", body: "Matilda and Sir Walter buffalo, Kikuyu, Greenlees Park and Wintergreen couch, matched to your sun, shade and lifestyle.", image: "2023/02/gal2023-7.jpg" },
   { icon: "truck", title: "Delivered Monday to Saturday", body: "On time delivery across Sydney and Regional NSW, with pallets for building sites and machine-laid Maxi Turf rolls for large open areas.", image: "2023/01/maxi-4.jpg" },
 ];
 const works = [
@@ -51,8 +51,8 @@ const works = [
   { image: "2026/10/kikuyu-park-lawn.jpg", title: "Kikuyu park lawn", tag: "Public space" },
   { image: "2024/03/wintergreen-3.jpg", title: "Wintergreen Couch lawn", tag: "Residential" },
 ];
-const sun = varieties.filter((v) => ["kikuyu", "wintergreen", "greenlees-park"].includes(v.slug));
-const shade = varieties.filter((v) => ["matilda", "sir-walter", "shademaster"].includes(v.slug));
+const sun = varieties.filter((v) => ["kikuyu", "wintergreen", "greenlees-park"].includes(v.slug)).concat(["matilda", "sir-walter"].map((s) => varieties.find((v) => v.slug === s)!));
+const shade = varieties.filter((v) => ["matilda", "sir-walter"].includes(v.slug));
 const cmp = tokenize(get("/turf-varieties/")!.lines).find((t) => t.t === "table") as { head: string[]; rows: string[][] };
 ---
 <Base title="Associated Turf Supplies Sydney | Instant Turf Supplier Sydney" description="Associated Turf Supplies Sydney - Farm fresh turf grass suppliers. Matilda Soft Leaf Buffalo, Kikuyu grass supplies. Delivery to Sydney metro" faqs={faqs}>
@@ -92,7 +92,7 @@ const cmp = tokenize(get("/turf-varieties/")!.lines).find((t) => t.t === "table"
           )}
         </p>
         <div class="sy__tail">
-          <p class="sy__more">Our range includes Sir Walter Buffalo, Matilda Soft Leaf Buffalo, Kikuyu, Wintergreen Couch and Greenlees Park Couch, harvested fresh to order and grown to the highest standards for long lasting results.</p>
+          <p class="sy__more">Our range includes Matilda Soft Leaf Buffalo, Sir Walter Buffalo, Kikuyu, Wintergreen Couch and Greenlees Park Couch, harvested fresh to order and grown to the highest standards for long lasting results.</p>
           <ul class="st__chips" data-chips>
           <li><span><Icon name="scissors" size={17} /></span>Cut fresh to order</li>
           <li><span><Icon name="truck" size={17} /></span>Sydney wide delivery</li>
@@ -169,13 +169,13 @@ const cmp = tokenize(get("/turf-varieties/")!.lines).find((t) => t.t === "table"
         <div class="sw__panel" data-panel="sun">
           <p class="label">Full sun, 6+ hours a day</p>
           <h2>When your yard is in full sun:</h2>
-          <p>Kikuyu and couch varieties such as Wintergreen and Greenlees Park need full sun to stay thick. Kikuyu is hardy and fast repairing, while the couches give a premium fine leaf finish.</p>
+          <p>Kikuyu and couch varieties such as Wintergreen and Greenlees Park need full sun to stay thick. Kikuyu is hardy and fast repairing, while the couches give a premium fine leaf finish. Soft leaf buffalo also loves full sun: Matilda and Sir Walter stay lush and dense in sunny yards and keep performing where parts of the lawn are shaded.</p>
           <ul class="sw__picks">{sun.map((v) => <li><a href={v.href}>{v.name}<Icon name="arrow" size={16} /></a></li>)}</ul>
         </div>
         <div class="sw__panel" data-panel="shade" hidden>
           <p class="label">Part shade, 3 to 4 hours of sun</p>
           <h2>When your yard is shaded:</h2>
-          <p>Buffalo grasses are the best performers in shady areas. Matilda and Sir Walter thrive with as little as 3 to 4 hours of direct sunlight, while Shademaster is up to 85% shade tolerant.</p>
+          <p>Buffalo grasses are the best performers in shady areas. Matilda and Sir Walter thrive with as little as 3 to 4 hours of direct sunlight, with Matilda our top pick for shaded family yards.</p>
           <ul class="sw__picks">{shade.map((v) => <li><a href={v.href}>{v.name}<Icon name="arrow" size={16} /></a></li>)}</ul>
         </div>
         <p class="sw__hint">Flip the shade switch to compare.</p>

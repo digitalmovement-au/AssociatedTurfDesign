@@ -69,8 +69,8 @@ export const varieties: Variety[] = [
   {
     slug: "matilda", name: "Matilda Soft Leaf Buffalo", short: "Matilda", family: "Buffalo",
     href: "/matilda-soft-leaf-buffalo-turf/", supplierHref: "/matilda-turf-soft-leaf-buffalo-grass-supplier/",
-    image: "2023/02/gal2023-7.jpg", tag: "Voted #1 by landscapers",
-    teaser: "A lush, resilient lawn with excellent durability and water efficiency. Ideal for busy households.",
+    image: "2023/02/gal2023-7.jpg", tag: "Our top pick · Voted #1 by landscapers",
+    teaser: "Our top recommendation for Sydney homes. A soft, fine, dense buffalo with excellent durability and water efficiency.",
     sun: "3 to 4 hours of direct sun", texture: "Soft, fine, dense",
     ratings: [r("Shade", "Excellent"), r("Drought", "Excellent"), r("Wear", "Very Good"), r("Easy care", "Low"), r("Frost", "Good")],
   },
@@ -85,7 +85,7 @@ export const varieties: Variety[] = [
   {
     slug: "kikuyu", name: "Kikuyu Turf Grass", short: "Kikuyu", family: "Kikuyu",
     href: "/kikuyu-grass-sydney/", supplierHref: "/kikuyu-turf-grass-supplier/",
-    image: "2026/10/kikuyu-associated-turf-1024x768.jpg", tag: "Hard wearing",
+    image: "2026/10/kikuyu-backyard-lawn.jpg", tag: "Hard wearing",
     teaser: "Fast growing and tough. Perfect for high traffic areas, acreage, schools and sporting fields.",
     sun: "Full sun", texture: "Medium-coarse",
     ratings: [r("Shade", "Poor"), r("Drought", "Very Good"), r("Wear", "Excellent"), r("Easy care", "High"), r("Frost", "Moderate")],
@@ -106,21 +106,13 @@ export const varieties: Variety[] = [
     sun: "Full sun", texture: "Fine",
     ratings: [r("Shade", "Poor"), r("Drought", "Moderate"), r("Wear", "Good"), r("Easy care", "Moderate"), r("Frost", "Moderate")],
   },
-  {
-    slug: "shademaster", name: "Shademaster Soft Leaf Buffalo", short: "Shademaster", family: "Buffalo",
-    href: "/shademaster-soft-leaf-buffalo-turf/",
-    image: "2018/07/shademaster.jpg", tag: "85% shade tolerant",
-    teaser: "A thick, spongy, dark green buffalo that thrives in shade and full sun. Gentle on children.",
-    sun: "4 to 5 hours of direct sun", texture: "Broad, soft",
-    ratings: [r("Shade", "Very Good"), r("Drought", "Good"), r("Wear", "Fair"), r("Easy care", "Low"), r("Frost", "Fair")],
-  },
 ];
 
 export const varietyByPath = (path: string) => varieties.find((v) => v.href === path || v.supplierHref === path);
 
 export const stats = [
   { value: 45, suffix: "+", label: "Years supplying Sydney" },
-  { value: 6, suffix: "", label: "Premium turf varieties" },
+  { value: 5, suffix: "", label: "Premium turf varieties" },
   { value: 6, suffix: "", label: "Delivery days every week" },
   { value: 35, suffix: "+", label: "Areas serviced across NSW" },
 ];
